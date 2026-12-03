@@ -13,11 +13,14 @@
     <meta property="og:title" content="{{ site.name }}{% if page.title %} — {{ page.title }}{% endif %}" />
     <meta property="og:description" content="{{ site.description }}" />
     <meta property="og:url" content="https://ogunasekara.github.io{{ page.url }}" />
-    <meta property="og:image" content="https://ogunasekara.github.io/assets/images/og-image.png" />
+    {% assign og_image = page['og-image'] | default: page['picture-url'] | default: '/assets/images/og-image.png' %}
+    <meta property="og:image" content="https://ogunasekara.github.io{{ og_image }}" />
+    {% if og_image == '/assets/images/og-image.png' %}
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="627" />
+    {% endif %}
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:image" content="https://ogunasekara.github.io/assets/images/og-image.png" />
+    <meta name="twitter:image" content="https://ogunasekara.github.io{{ og_image }}" />
 
     <!-- Favicons -->
     <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png">

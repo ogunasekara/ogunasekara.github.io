@@ -2,6 +2,7 @@
 layout: project
 title:  "Backlog"
 picture-url: "/assets/images/backlog/backlog-cover.svg"
+og-image: "/assets/images/backlog/backlog-cover.png"
 type: "web"
 timeframe: "2026"
 order: 8
