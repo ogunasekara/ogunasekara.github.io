@@ -7,6 +7,18 @@
     <meta name="description" content="{{ site.meta_description }}" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
+    <!-- Social preview (LinkedIn, etc.) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="{{ site.name }}" />
+    <meta property="og:title" content="{{ site.name }}{% if page.title %} — {{ page.title }}{% endif %}" />
+    <meta property="og:description" content="{{ site.description }}" />
+    <meta property="og:url" content="https://ogunasekara.github.io{{ page.url }}" />
+    <meta property="og:image" content="https://ogunasekara.github.io/assets/images/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="627" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://ogunasekara.github.io/assets/images/og-image.png" />
+
     <!-- Favicons -->
     <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32x32.png">
